@@ -69,7 +69,7 @@ Matrix ParallelMultiplyMatrix_Alg3(const Matrix& left, const Matrix& right) {
     int len = static_cast<int>(left.size());
     Matrix res(len, std::vector<double>(len, 0.0));
 
-#pragma omp parallel for num_threads(12) schedule(dynamic)
+#pragma omp parallel for if(len > 40) num_threads(12) schedule(dynamic)
     for (int i = 0; i < len; ++i) {
         for (int k = 0; k < len; ++k) {
             for (int j = 0; j < len; ++j) {
@@ -165,8 +165,8 @@ int main() {
     int q;
     std::cin >> q;
 
-    Matrix A = GenerateRandomMatrix(30);
-    Matrix B = GenerateRandomMatrix(30);
+    Matrix A = GenerateRandomMatrix(50);
+    Matrix B = GenerateRandomMatrix(50);
 
     //std::cout << "Alghorithm 1:" << "\n";
     //RunBenchmark(q, MultiplyMatrix_Alg1, A, B);
