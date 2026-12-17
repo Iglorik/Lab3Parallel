@@ -1,0 +1,18 @@
+1. Alg3 - N = 100, q = 400000, Execution time = 11,8 sec
+2. Alg2 - N = 100, q = 25000, Exec time = 10 sec
+3. Alg1 - N = 100, q = 270, Exec time = 11 sec
+
+
+
+
+
+
+
+
+
+N = 5, q = 60000000, Execution time = 10,8 sec
+N = 10, q = 25000000, Execution time = 10,4 sec
+N = 50, q = 800000, Execution time = 11 sec
+N = 100, q = 125000, Execution time = 11,5 sec
+N = 200, q = 10000, Execution time = 10,9 sec
+N = 500, q = 600, Execution time = 10,5 sec
